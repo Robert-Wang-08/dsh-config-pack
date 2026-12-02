@@ -4,6 +4,8 @@
 
 ## 未发布
 
+官方宿主依赖从 `0.2.1-rc.5` 改钉到 `0.2.2-rc.5`：根 `package.json` 的 dependencies 与 peerDependencies、PTC bundle、公共模板 bundle、`assets/plugin-channel-policy.json` 与 `docs/plugin-channel-policy.md`。`@local/dsh-subagent-acp-resilient` 改钉提交 `c258852c6faf4c319365f5c593b6df379e9a3047`（0.2.4，尚未打 tag）。`dsh-archived-sessions` 仍钉 `v0.4.4`。
+
 新增 `mcp-notion` 行：官方 `@notionhq/notion-mcp-server`（stdio，24 个 Notion REST 工具），默认禁用，仅在 `DSHPACK_NOTION_ENTRY`（`bin/cli.mjs` 绝对路径）与 `NOTION_TOKEN` 同时存在时注册；令牌写在行 `env` 里显式传入（mcp-client 会擦除子进程中名字含 `TOKEN` 的继承变量）。配套更新 `pack.manifest.yaml` 的 `owns` / `requires_env`、README 目录与开关表（含安装、share、验收、撤下步骤）以及 `templates/device-config.env.example`。
 
 `scripts/setup.ps1` 支持 `DSHPACK_NO_PROXY`：把逗号/空白分隔的旁路条目**合并**进用户级 `NO_PROXY`（保留既有 loopback 与用户条目、去重、幂等），因为该变量名不带 `DSHPACK_` 前缀、原逻辑会整条跳过；直接覆盖则会丢掉本机已有条目。配套更新 `templates/device-config.env.example` 与 README 环境变量表，并说明 `DSHPACK_TICKTICK_ENTRY` 与旁路的搭配（TickTick MCP 的 `fetch failed` 多由代理抖动引起）。合并时同时读取 Machine 与 User 两级 `NO_PROXY`（原先只读 User：用户级写入会遮蔽同名 Machine 级变量，企业级旁路条目会从生效值里消失），写回仍只动 User 级。

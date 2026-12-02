@@ -143,8 +143,8 @@
     {
       "package": "@deepseek-ai/dsh-subagent-acp",
       "settings_adapter": "subagent-acp-opencode",
-      "install_source": "@deepseek-ai/dsh-subagent-acp@0.2.1-rc.5",
-      "observed_version": "0.2.1-rc.5",
+      "install_source": "@deepseek-ai/dsh-subagent-acp@0.2.2-rc.5",
+      "observed_version": "0.2.2-rc.5",
       "update": "host/config-pack baseline upgrade",
       "reason": "ACP row configuration is part of the runtime route",
       "authorship": {
@@ -174,8 +174,8 @@
     {
       "package": "@deepseek-ai/dsh-mcp-client",
       "settings_adapter": "mcp-rows",
-      "install_source": "@deepseek-ai/dsh-mcp-client@0.2.1-rc.5",
-      "observed_version": "0.2.1-rc.5",
+      "install_source": "@deepseek-ai/dsh-mcp-client@0.2.2-rc.5",
+      "observed_version": "0.2.2-rc.5",
       "update": "host/config-pack baseline upgrade",
       "reason": "MCP endpoint rows and enablement affect runtime behavior",
       "authorship": {
@@ -206,8 +206,8 @@
   "public": [
     {
       "package": "@deepseek-ai/dsh-subagent-claude-code",
-      "source": "@deepseek-ai/dsh-subagent-claude-code@0.2.1-rc.5",
-      "observed_version": "0.2.1-rc.5",
+      "source": "@deepseek-ai/dsh-subagent-claude-code@0.2.2-rc.5",
+      "observed_version": "0.2.2-rc.5",
       "install": "pack dependency",
       "update": "target device installs config-pack release",
       "settings": "public channel; settings configured on target",
@@ -236,8 +236,8 @@
     },
     {
       "package": "@deepseek-ai/dsh-subagent-codex",
-      "source": "@deepseek-ai/dsh-subagent-codex@0.2.1-rc.5",
-      "observed_version": "0.2.1-rc.5",
+      "source": "@deepseek-ai/dsh-subagent-codex@0.2.2-rc.5",
+      "observed_version": "0.2.2-rc.5",
       "install": "pack dependency",
       "update": "target device installs config-pack release",
       "settings": "public channel; settings configured on target",

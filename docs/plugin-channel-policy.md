@@ -45,8 +45,8 @@ PTC switches 的开关和角色参与策略由 provider-failover 的 route-confi
 | dsh-plugin-provider-badge | 项目自写 | Robert-Wang-08 | 配置包（含 adapter 声明的配置） | 未知 | provider-badge | github:Robert-Wang-08/dsh-plugin-provider-badge#v0.3.1 | 0.4.0 | user-visible provider display settings |
 | dsh-plugin-sidebar-visibility | 项目自写 | Robert-Wang-08 | 配置包（含 adapter 声明的配置） | 未知 | sidebar-visibility | github:Robert-Wang-08/dsh-plugin-sidebar-visibility#v0.0.7 | 0.0.7 | portable sidebar visibility preferences |
 | @jiangdaoli/dsh-archived-sessions | 上游 fork，本地维护 | Jiangdl0220（原作者）；Robert-Wang-08（fork 维护） | 配置包（含 adapter 声明的配置） | 未知 | archived-sessions | github:Robert-Wang-08/dsh-archived-sessions#v0.4.4 | 0.4.4 | archive plugin configuration and restore behavior |
-| @deepseek-ai/dsh-subagent-acp | DeepSeek 官方 | deepseek-ai | 配置包（含 adapter 声明的配置） | 未知 | subagent-acp-opencode | @deepseek-ai/dsh-subagent-acp@0.2.1-rc.5 | 0.2.1-rc.5 | ACP row configuration is part of the runtime route |
-| @deepseek-ai/dsh-mcp-client | DeepSeek 官方 | deepseek-ai | 配置包（含 adapter 声明的配置） | 未知 | mcp-rows | @deepseek-ai/dsh-mcp-client@0.2.1-rc.5 | 0.2.1-rc.5 | MCP endpoint rows and enablement affect runtime behavior |
+| @deepseek-ai/dsh-subagent-acp | DeepSeek 官方 | deepseek-ai | 配置包（含 adapter 声明的配置） | 未知 | subagent-acp-opencode | @deepseek-ai/dsh-subagent-acp@0.2.2-rc.5 | 0.2.2-rc.5 | ACP row configuration is part of the runtime route |
+| @deepseek-ai/dsh-mcp-client | DeepSeek 官方 | deepseek-ai | 配置包（含 adapter 声明的配置） | 未知 | mcp-rows | @deepseek-ai/dsh-mcp-client@0.2.2-rc.5 | 0.2.2-rc.5 | MCP endpoint rows and enablement affect runtime behavior |
 
 Adapter 只处理配置来源；插件本体仍按公共安装来源安装。目标设备先安装插件，再应用配置并重启 DSH。
 
@@ -56,8 +56,8 @@ Adapter 只处理配置来源；插件本体仍按公共安装来源安装。目
 
 | 插件 | 代码归属 | 作者/维护方 | 备份方式 | 初始安装时间 | 公共来源 / 版本 | 默认安装 | 更新方式 | 状态 |
 |---|---|---|---|---|---|---|---|---|
-| @deepseek-ai/dsh-subagent-claude-code | DeepSeek 官方 | deepseek-ai | 仅登记，自行安装配置 | 未知 | @deepseek-ai/dsh-subagent-claude-code@0.2.1-rc.5 / 0.2.1-rc.5 | pack dependency | target device installs config-pack release | 公共 |
-| @deepseek-ai/dsh-subagent-codex | DeepSeek 官方 | deepseek-ai | 仅登记，自行安装配置 | 未知 | @deepseek-ai/dsh-subagent-codex@0.2.1-rc.5 / 0.2.1-rc.5 | pack dependency | target device installs config-pack release | 公共 |
+| @deepseek-ai/dsh-subagent-claude-code | DeepSeek 官方 | deepseek-ai | 仅登记，自行安装配置 | 未知 | @deepseek-ai/dsh-subagent-claude-code@0.2.2-rc.5 / 0.2.2-rc.5 | pack dependency | target device installs config-pack release | 公共 |
+| @deepseek-ai/dsh-subagent-codex | DeepSeek 官方 | deepseek-ai | 仅登记，自行安装配置 | 未知 | @deepseek-ai/dsh-subagent-codex@0.2.2-rc.5 / 0.2.2-rc.5 | pack dependency | target device installs config-pack release | 公共 |
 | @local/dsh-ptc-multi-agent-mode | 项目自写 | Robert-Wang-08 / wang | 仅登记，自行安装配置 | 未知 | github:Robert-Wang-08/dsh-config-pack#v0.11.4 (dsh-bundle) / 0.16.1 | pack bundle | target device installs config-pack release | 公共 |
 | @local/dsh-subagent-acp-resilient | 项目自写增强，基于官方 ACP | Robert-Wang-08（本地增强）；deepseek-ai（官方 ACP 契约） | 仅登记，自行安装配置 | 未知 | github:Robert-Wang-08/dsh-subagent-acp-resilient#v0.2.3 / 0.2.3 | pack dependency | target device installs config-pack release | 公共 |
 | @weibaohui/dsh-dashboard | 外部第三方 | weibaohui | 仅登记，自行安装配置 | 未知 | @weibaohui/dsh-dashboard@0.2.1 / 0.2.1 | public npm dependency | target device installs exact declared version | 公共 |

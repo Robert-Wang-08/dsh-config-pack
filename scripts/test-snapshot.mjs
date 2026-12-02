@@ -284,7 +284,7 @@ assert.equal(r.json.gates.settings_coverage, 'pass', 'optional missing cordis ro
 
 // Q3: bundle-only plugins with no independent settings export are not_applicable, not unsupported
 reset();
-put('profiles/test/package.json', JSON.stringify({ dependencies: { 'dsh-config-pack': '0.11.7', '@local/dsh-preset-failover-tiers': '0.1.0', 'dsh-codex-cred-sync': '1.0.0', '@deepseek-ai/dsh-web-app': '0.2.1-rc.5' }, dsh: { profile: { bundles: ['dsh-config-pack', '@local/dsh-preset-failover-tiers', 'dsh-codex-cred-sync', '@deepseek-ai/dsh-web-app'] } } }, null, 2));
+put('profiles/test/package.json', JSON.stringify({ dependencies: { 'dsh-config-pack': '0.11.7', '@local/dsh-preset-failover-tiers': '0.1.0', 'dsh-codex-cred-sync': '1.0.0', '@deepseek-ai/dsh-web-app': '0.2.2-rc.5' }, dsh: { profile: { bundles: ['dsh-config-pack', '@local/dsh-preset-failover-tiers', 'dsh-codex-cred-sync', '@deepseek-ai/dsh-web-app'] } } }, null, 2));
 r = run(['backup', '--dsh-home', HOME, '--profile', 'test', '--out', join(WORK, 'snapQ3'), '--rehearse-rebuild', OK_REBUILD]);
 const mQ3 = JSON.parse(readFileSync(join(WORK, 'snapQ3', 'manifest.json'), 'utf8'));
 for (const name of ['dsh-config-pack', '@local/dsh-preset-failover-tiers', 'dsh-codex-cred-sync', '@deepseek-ai/dsh-web-app']) {
