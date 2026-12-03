@@ -1,6 +1,8 @@
 # DSH 配置行归属对照表（2026-10-13）
 
 > 由脚本扫描三类声明源生成（顶层 patch 行与 insert 块内行分别统计；bundle 路径用真实 profile 的 package.json 解析）。可复现，非手工整理。
+>
+> 2026-12-03 补记：0.2.2-rc.5 起，`list_agents` 不再是单独的 Cordis 子路径，已并入根插件 `tool-subagent-control`。下面两张对照表里对应的那一行已从本文删除，避免再被当成当前包仍声明的行。第 3 节标题已改成删除后的 50 行。第 2 节的规模数字和第 6 节的「51 行冲突」仍是 2026-10-13 当天的扫描结论，没有按这次删除重算。
 
 ## 1. 机制前提（已实测）
 
@@ -27,7 +29,7 @@
 | `bundle:dsh-ptc-multi-agent-mode` | bundle | 0 | 43 | 43 |
 | `bundle:dsh-preset-failover-tiers` | bundle | 1 | 0 | 1 |
 
-## 3. 冲突行：被多个源声明（共 51 行）
+## 3. 冲突行：被多个源声明（共 50 行）
 
 | 行 id | 声明源 |
 |---|---|
@@ -74,7 +76,6 @@
 | `tool-subagent-control` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] + bundle:dsh-ptc-multi-agent-mode [insert-row] |
 | `tool-subagent-fork` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] + bundle:dsh-ptc-multi-agent-mode [insert-row] |
 | `tool-subagent-kimi` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] |
-| `tool-subagent-list-agents` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] + bundle:dsh-ptc-multi-agent-mode [insert-row] |
 | `tool-subagent-opencode` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] |
 | `tool-todo` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] + bundle:dsh-ptc-multi-agent-mode [insert-row] |
 | `tool-web` | web-profile-patch [insert-row] + dsh-config-pack [insert-row] + bundle:dsh-ptc-multi-agent-mode [insert-row] |
@@ -173,7 +174,6 @@
 | `tool-subagent-fork` | bundle:dsh-ptc-multi-agent-mode, dsh-config-pack, web-profile-patch | 归 git 包 | pack 已声明 |
 | `tool-subagent-kimi` | dsh-config-pack, web-profile-patch | 归 git 包 | pack 已声明 |
 | `tool-subagent-kimi-docs` | bundle:dsh-ptc-multi-agent-mode | 归 PTC bundle | pack.manifest delegated 已登记为委托 |
-| `tool-subagent-list-agents` | bundle:dsh-ptc-multi-agent-mode, dsh-config-pack, web-profile-patch | 归 git 包 | pack 已声明 |
 | `tool-subagent-opencode` | dsh-config-pack, web-profile-patch | 归 git 包 | pack 已声明 |
 | `tool-subagent-opencode-dsv41` | bundle:dsh-ptc-multi-agent-mode | 归 PTC bundle | pack.manifest delegated 已登记为委托 |
 | `tool-todo` | bundle:dsh-ptc-multi-agent-mode, dsh-config-pack, web-profile-patch | 归 git 包 | pack 已声明 |

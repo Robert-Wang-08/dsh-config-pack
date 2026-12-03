@@ -4,6 +4,8 @@
 
 ## 未发布
 
+去掉 0.2.1-rc.5 遗留的 Cordis 插件行 `tool-subagent-list-agents`（`@deepseek-ai/dsh-tool-subagent-control/list-agents`）。0.2.2-rc.5 已删除该子路径，`list_agents` 改由根插件 `@deepseek-ai/dsh-tool-subagent-control` 注册；留下旧行会让 `dsh-agent-preset-registry` 报 `never started`，dsh-superagent 起不来。源文件是 `config/50-presets.yml`，根 `cordis.patch.yml` 由 `npm run build` 重生成；PTC bundle 与公共模板里的同名副本一并删除。根行 `tool-subagent-control` 保留。
+
 官方宿主依赖从 `0.2.1-rc.5` 改钉到 `0.2.2-rc.5`：根 `package.json` 的 dependencies 与 peerDependencies、PTC bundle、公共模板 bundle、`assets/plugin-channel-policy.json` 与 `docs/plugin-channel-policy.md`。`@local/dsh-subagent-acp-resilient` 改钉提交 `c258852c6faf4c319365f5c593b6df379e9a3047`（0.2.4，尚未打 tag）。`dsh-archived-sessions` 仍钉 `v0.4.4`。
 
 新增 `mcp-notion` 行：官方 `@notionhq/notion-mcp-server`（stdio，24 个 Notion REST 工具），默认禁用，仅在 `DSHPACK_NOTION_ENTRY`（`bin/cli.mjs` 绝对路径）与 `NOTION_TOKEN` 同时存在时注册；令牌写在行 `env` 里显式传入（mcp-client 会擦除子进程中名字含 `TOKEN` 的继承变量）。配套更新 `pack.manifest.yaml` 的 `owns` / `requires_env`、README 目录与开关表（含安装、share、验收、撤下步骤）以及 `templates/device-config.env.example`。
